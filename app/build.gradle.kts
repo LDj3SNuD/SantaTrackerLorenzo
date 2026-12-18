@@ -15,3 +15,7 @@ android {
         versionName = "1.0"
     }
 }
+
+kotlin {
+    jvmToolchain(17)
+}
